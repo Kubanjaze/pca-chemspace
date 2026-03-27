@@ -88,6 +88,15 @@ pca-chemspace/
 
 ---
 
+## Key Concepts
+- **ECFP4 fingerprints**: Morgan radius=2, nBits=2048, useChirality=True — same parameters as Phase 05
+- **PCA (Principal Component Analysis)**: dimensionality reduction from 2048-bit fingerprint space to 2D
+- **Explained variance ratio**: measures how much structural information each PC captures
+- **Chemical space visualization**: scatter plot colored by pIC50 shows whether potent compounds cluster
+- **scikit-learn PCA**: `PCA(n_components=2).fit_transform(X)` on binary fingerprint matrix
+
+---
+
 ## 3. Module Specification
 
 ### `load_compounds(path)` → pd.DataFrame
